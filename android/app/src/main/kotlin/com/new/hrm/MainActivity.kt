@@ -1,4 +1,4 @@
-package com.example.feetrack_partner_employess
+package com.feetrack.hrm
 
 import io.flutter.embedding.android.FlutterActivity
 

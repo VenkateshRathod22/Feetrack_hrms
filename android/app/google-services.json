@@ -1,21 +1,40 @@
 {
   "project_info": {
-    "project_number": "1036824821230",
-    "project_id": "feetrack-partner-employee",
-    "storage_bucket": "feetrack-partner-employee.firebasestorage.app"
+    "project_number": "304281412537",
+    "project_id": "feetrack-d7036",
+    "storage_bucket": "feetrack-d7036.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:1036824821230:android:9b4007b696d5a9ef9922ff",
+        "mobilesdk_app_id": "1:304281412537:android:a32db56a7ea3046cfc0c68",
         "android_client_info": {
-          "package_name": "com.example.feetrack_partner_employess"
+          "package_name": "com.app.tracks"
         }
       },
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyDtMI-J6UnEjvkrUfBwje9rnZhmJihuI7w"
+          "current_key": "AIzaSyAMjhpB-JaqlSuC8qckmm2PPAi1hg3Mtkg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:304281412537:android:adb8637578c07807fc0c68",
+        "android_client_info": {
+          "package_name": "com.new.hrm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAMjhpB-JaqlSuC8qckmm2PPAi1hg3Mtkg"
         }
       ],
       "services": {

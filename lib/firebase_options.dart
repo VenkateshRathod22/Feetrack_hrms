@@ -50,13 +50,12 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyDtMI-J6UnEjvkrUfBwje9rnZhmJihuI7w',
-    appId: '1:1036824821230:android:9b4007b696d5a9ef9922ff',
-    messagingSenderId: '1036824821230',
-    projectId: 'feetrack-partner-employee',
-    storageBucket: 'feetrack-partner-employee.firebasestorage.app',
+    apiKey: 'AIzaSyAMjhpB-JaqlSuC8qckmm2PPAi1hg3Mtkg',
+    appId: '1:304281412537:android:adb8637578c07807fc0c68',
+    messagingSenderId: '304281412537',
+    projectId: 'feetrack-d7036',
+    storageBucket: 'feetrack-d7036.firebasestorage.app',
   );
-
   static const FirebaseOptions ios = FirebaseOptions(
     apiKey: 'AIzaSyCX6SkdaWFEJ5bG8wSiyq2-1l3ifevXrXo',
     appId: '1:1036824821230:ios:c14f6614446d4e709922ff',
